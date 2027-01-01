@@ -67,12 +67,12 @@ The 50th Geometry Symposium, Hokkaido Univ. 2003 Aug.
 
 #ifdef JAPAN
 <li>量子アファン環の結晶基底と両側セル,
-<a href="TeX/jhyougen.ps.gz">gzipped postscript file</a>(= OHP sheets),
+<a href="TeX/jhyougen.pdf">PDF</a>(= OHP sheets),
 2002年表現論シンポジウム予稿, 2002年11月  
 #endif
 
 <li>Geometric construction of representations of affine algebras,
-<a href="TeX/ICM2002OHP.ps.gz">gzipped postscript file</a> for OHP sheets,
+<a href="TeX/ICM2002OHP.pdf">PDF</a> for OHP sheets,
 ICM2002, Beijing, 2002 Aug.
 
 <li>Quiver varieties and McKay correspondence,
@@ -97,27 +97,26 @@ June 12 (Mon)- 16 (Fri), 2000
 #ifdef JAPAN
 <li>箙多様体と量子展開環 (2000年度日本数学会春季賞に関連するもの)
 <ul>
-<li><a href="TeX/jsyunki.ps.gz">予稿集原稿</a>,
-<li><a href="TeX/OHP_sheets.ps.gz">OHPシート</a>,
-<li><a href="TeX/jsuugaku.ps.gz">雑誌「数学」原稿</a>(gzipped ps files)
+<li><a href="TeX/jsyunki.pdf">予稿集原稿</a>,
+<li><a href="TeX/OHP_sheets.pdf">OHPシート</a>,
+<li><a href="https://www.jstage.jst.go.jp/article/sugaku1947/52/4/52_4_337/_pdf/-char/ja">「箙多様体と量子アファイン環」『数学』掲載版（PDF、J-STAGE）</a>
 </ul>
 #endif
 
 #ifdef JAPAN
 <li>箙多様体とquantum affine algebras,
-<a href="TeX/shoji.ps.gz">gzipped postscript file</a>,
+<a href="TeX/shoji.pdf">PDF</a>,
 第3回代数群と量子群の表現論シンポジウム報告集原稿, 2000年6月
 #endif
 
 <li>``$t$-analogue of the $q$-characters of finite dimensional
 representations of quantum affine algebras'', 
-<a href="TeX/QcharOHP.ps.gz">OHP sheets</a>
-(gzipped ps file),
+<a href="TeX/QcharOHP.pdf">OHP sheets (PDF)</a>,
 International Workshop on Physics and Combinatorics 2000, Nagoya, 2000 Aug.
 
 #ifdef JAPAN
 <li>Introduction to Quiver varieties--箙多様体入門,
-<a href="TeX/jkinosaki.ps.gz">postscript file</a>,
+<a href="TeX/jkinosaki.pdf">PDF</a>,
 城崎代数幾何シンポジウム, 2000年10月
 
 <li>Quiver varieties and finite dimensional representations of quantum affine algebras, <a href="TeX/jquiver.pdf">PDF</a>, 数理研講究録1124, 群の表現および非可換調和解析研究集会, 数理研, 1999年8月
@@ -133,17 +132,17 @@ International Workshop on Physics and Combinatorics 2000, Nagoya, 2000 Aug.
 #ifdef JAPAN
 <li>97年春日本数学会学会における幾何学賞授賞記念講演「母空間とstring duality」
 <ul>
-<li><a href="TeX/OHP.ps.gz">OHPシート (gzipped ps file 107087 bytes)</a>
-<li><a href="TeX/gakkai.ps.gz"> 予稿 (gzipped ps file 85134 bytes) </a>
+<li><a href="TeX/OHP.pdf">OHPシート (PDF)</a>
+<li><a href="TeX/gakkai.pdf"> 予稿 (PDF) </a>
 </ul>
 #endif
 
-<li><a href="TeX/jack.tar.gz"> Jack polynomials and Hilbert schemes of points (tar gzipped TeX/DVI files 72240bytes) </a>,
+<li><a href="TeX/jack.pdf"> Jack polynomials and Hilbert schemes of points (PDF) </a>,
 <a href="http://xxx.yukawa.kyoto-u.ac.jp/abs/alg-geom/9610021">
 alg-geom/9610021</a>.
 
 #ifdef JAPAN
-<li><a href="TeX/kinosaki.tar.gz">Instantons and affine Lie algebras</a>, (1995年11月 城崎シンポジウム報告集 tar gzipped TeX/DVI files 46123bytes)
+<li><a href="TeX/kinosaki.pdf">Instantons and affine Lie algebras</a> (1995年11月 城崎シンポジウム報告集, PDF・13ページ版)
 
 <li><a href="seiberg-witten.html">Seiberg-Witten方程式とそのモジュライ</a>,(1995年度代数学シンポジウム 報告集 Gif files) (12 pages)
 #endif
@@ -191,14 +190,14 @@ Exercise (Sorry in Japanese)
 #endif
 </h1><ul>
 #ifdef JAPAN
-<li><a href="TeX/KE.tar.gz"> 
-    Kaehler-Einstein 計量に関する演習問題 (tar gzipped TeX/DVI files 16192bytes)</a>
-<li><a href="TeX/linearalg.tar.gz"> 
-    線形代数の演習問題 (tar gzipped TeX/DVI files 123519bytes)</a>
-<li><a href="TeX/suuri1.tar.gz"> 
-    数理科学I(陰関数定理, Gauss-Greenの公式など)の演習問題 (tar gzipped TeX/DVI files 22799bytes)</a>
-<li><a href="TeX/suuri5.tar.gz">
-    数理科学V(εδ論法関係)の演習問題 (tar gzipped TeX/DVI files 18204bytes)</a>
+<li><a href="TeX/KE.pdf"> 
+    Kaehler-Einstein 計量に関する演習問題 (PDF)</a>
+<li><a href="TeX/linearalg.pdf"> 
+    線形代数の演習問題 (PDF)</a>
+<li><a href="TeX/suuri1.pdf"> 
+    数理科学I(陰関数定理, Gauss-Greenの公式など)の演習問題 (PDF)</a>
+<li><a href="TeX/suuri5.pdf">
+    数理科学V(εδ論法関係)の演習問題 (PDF)</a>
 #endif
 
 </ul>

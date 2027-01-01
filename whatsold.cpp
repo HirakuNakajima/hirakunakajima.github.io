@@ -167,7 +167,7 @@ I received <a href="http://www.ams.org/new-in-math/press/cole-nakajima.html">200
 (2002/09/12)
 #endif
 
-<li><a href="TeX/ICM2002OHP.ps.gz">
+<li><a href="TeX/ICM2002OHP.pdf">
 #ifdef JAPAN
 私のICM 2002北京の全体講演のOHPシート</a>をおきました.
 #else
@@ -202,7 +202,7 @@ Lectures at the University of Hong Kong
 </a>
 (2001/02/25)
 
-<li><a href="TeX/jkinosaki.ps.gz">
+<li><a href="TeX/jkinosaki.pdf">
 Introduction to Quiver varieties--箙多様体入門</a>,
 2000年城崎シンポジウム報告集原稿
 (2001/02/01)
@@ -237,7 +237,7 @@ of the 2000 Spring Prize of the Mathematical Society of Japan.
 
 #ifdef JAPAN
 <li>2000年度日本数学会春期賞記念の雑誌「数学」の
-<a href="TeX/jsuugaku.ps.gz">原稿</a>を公開しました.
+原稿を公開しました. <a href="https://www.jstage.jst.go.jp/article/sugaku1947/52/4/52_4_337/_pdf/-char/ja">「箙多様体と量子アファイン環」掲載版（PDF、J-STAGE）</a>
 (2000/05/29)
 
 <li> 「数学のたのしみ」No.19 20世紀数学の渦流2 に私と夏目さん藤原さんの対談がのっています. この号では新井さんが大活躍です. (2000/05/26)
@@ -254,13 +254,13 @@ of the 2000 Spring Prize of the Mathematical Society of Japan.
 <li>
 #ifdef JAPAN
 2000年度日本数学会春期賞を受賞しました.
-<a href="TeX/jsyunki.ps.gz">予稿集原稿</a>,
-<a href="TeX/OHP_sheets.ps.gz">OHPシート</a>
+<a href="TeX/jsyunki.pdf">予稿集原稿</a>,
+<a href="TeX/OHP_sheets.pdf">OHPシート</a>
 #else
 I have received the 2000 Spring Prize of the Mathematical Society of Japan.
 Here are
-<a href="TeX/jsyunki.ps.gz">abstract</a> and
-<a href="TeX/OHP_sheets.ps.gz">OHP sheets</a>
+<a href="TeX/jsyunki.pdf">abstract</a> and
+<a href="TeX/OHP_sheets.pdf">OHP sheets</a>
 in Japanese
 #endif
 (2000/04/06)
@@ -269,7 +269,7 @@ in Japanese
 <li><a href="bibli-j.html">履歴書</a>を若干更新した.
 (2000/03/18)
 
-<li>日本語の論文<a href="TeX/jsyunki.ps.gz">`箙多様体と量子アファイン環'</a>(構成の思想的背景を解説したもの)(ps file)を公開した.
+<li>日本語の論文<a href="TeX/jsyunki.pdf">`箙多様体と量子アファイン環'</a>(構成の思想的背景を解説したもの)(PDF)を公開した.
 (2000/02/28)
 
 <li>ebiraのhttpサーバで動かしていた掲示板を停止しました.
@@ -563,7 +563,7 @@ I run the http server at Ebira.
 #endif
 
 #ifdef JAPAN
-<li><a href="TeX/OHP.ps.gz">97年春日本数学会学会における幾何学賞授賞記念講演「母空間とstring duality」のOHPシート (gzipped ps file 107087 bytes)</a> (1997/04/10)
+<li><a href="TeX/OHP.pdf">97年春日本数学会学会における幾何学賞授賞記念講演「母空間とstring duality」のOHPシート (PDF)</a> (1997/04/10)
 #endif
 
 <li>
@@ -575,38 +575,38 @@ I moved to Department of Mathematics, Kyoto University
 (1997/04/01)
 
 #ifdef JAPAN
-<li><a href="TeX/gakkai.ps.gz"> 97年春日本数学会学会における幾何学賞記念講演「母空間とstring duality」の原稿 (gzipped PS file 85134 bytes) </a> (1997/03/01)
+<li><a href="TeX/gakkai.pdf"> 97年春日本数学会学会における幾何学賞記念講演「母空間とstring duality」の原稿 (PDF) </a> (1997/03/01)
 <li><a href="MathHowTo.html">
     数学科の学生のための数学の勉強の仕方について</a>(1997/01/12)
 <li><a href="Articles/Newton.txt">
      Four-dimensional Geometry and Quatnum Field Theory (ニュートン研究所) での講演の紹介 (Witten, Donaldson, Taubes と Moore)</a>(1996/12/19)
 #endif
-<li><a href="TeX/jack.tar.gz"> Jack polynomials and Hilbert schemes of points (tar gzipped TeX/DVI files 72240bytes) </a>
+<li><a href="TeX/jack.pdf"> Jack polynomials and Hilbert schemes of points (PDF) </a>
  (1996/10/31)
 
 <li><a href="TeX/lecture.dvi.gz">
     Lectures on Hilbert schemes of points on surfaces (gzipped DVI file 198675byes)</a>
  (1996/10/10)
 #ifdef JAPAN
-<li><a href="TeX/suuri5.tar.gz"> 
-   数理科学V(εδ論法関係)の演習問題 (tar gzipped TeX/DVI files 18204bytes)</a>
-<li><a href="TeX/KE.tar.gz"> 
-    Kaehler-Einstein 計量に関する演習問題 (tar gzipped TeX/DVI files 16192bytes)</a>
+<li><a href="TeX/suuri5.pdf"> 
+   数理科学V(εδ論法関係)の演習問題 (PDF)</a>
+<li><a href="TeX/KE.pdf"> 
+    Kaehler-Einstein 計量に関する演習問題 (PDF)</a>
  (1996/07/16)
-<li><a href="TeX/suuri1.tar.gz"> 
-    数理科学I(陰関数定理, Gauss-Greenの公式など)の演習問題 (tar gzipped TeX/DVI files 22799bytes)</a>
+<li><a href="TeX/suuri1.pdf"> 
+    数理科学I(陰関数定理, Gauss-Greenの公式など)の演習問題 (PDF)</a>
  (1996/07/08)
 #endif
 
 <li>I changed the layout a little bit. (1996/04/15)</a>
 #ifdef JAPAN
-<li><a href="TeX/linalg.tar.gz"> 
-    線形代数の演習問題 (tar gzipped TeX/DVI files 123519bytes)</a>
+<li><a href="TeX/linearalg.pdf"> 
+    線形代数の演習問題 (PDF)</a>
     (1996/04/15)
 
-<li><a href="TeX/kinosaki.tgz">
+<li><a href="TeX/kinosaki.pdf">
     Instantons and affine Lie algebras
-	(tar gzipped TeX/DVI files 46123bytes)</a>
+	(PDF・13ページ版)</a>
     (1996/01/08)
 #endif
 

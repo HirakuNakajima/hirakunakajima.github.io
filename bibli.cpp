@@ -786,7 +786,8 @@ DOI: <a href="https://doi.org/10.1007/s00208-003-0467-0">10.1007/s00208-003-0467
 \item Ebira tayoutai to Ryousi affine kan (Quiver varieties and quantum affine algebras) (in Japanese),
 Suugaku {\bf 52} (2000), 337--359.
 #endif
-DOI: <a href="https://doi.org/10.11429/sugaku1947.52.337">10.11429/sugaku1947.52.337</a>
+DOI: <a href="https://doi.org/10.11429/sugaku1947.52.337">10.11429/sugaku1947.52.337</a>,
+<a href="https://www.jstage.jst.go.jp/article/sugaku1947/52/4/52_4_337/_pdf/-char/ja">PDF (J-STAGE)</a>
 #ifdef JAPAN
 <br>
 日本数学会賞春季賞授賞のときに書いたもの. 雑誌「数学」では禁止のはずのfootnoteがついている. 
@@ -1582,7 +1583,8 @@ URI: <a href="http://hdl.handle.net/2433/84255">http://hdl.handle.net/2433/84255
 
 #ifdef JAPAN
 \item Instantons and affine Lie algebras,
-<a href="TeX/jkinosaki95.pdf">pdf</a>,
+<a href="TeX/jkinosaki95.pdf">PDF（12ページ版）</a>,
+<a href="TeX/kinosaki.pdf">PDF（13ページ版）</a>,
 1995 代数幾何学シンポジューム記録, 116--128.
 #endif
 
@@ -1619,7 +1621,7 @@ URI: <a href="http://hdl.handle.net/2433/63563">http://hdl.handle.net/2433/63563
 in `Proceedings of RIMS Project 1999/2000,
 Algebraic Geometry and Integrable Systems related to String theory',
 RIMS Kokyuroku {\bf 1232} (2001), 29--33.
-<a href="TeX/blowup.ps.gz">postscript file</a>,
+<a href="TeX/blowup.pdf">PDF</a>,
 or 
 URI: <a href="http://hdl.handle.net/2433/41480">http://hdl.handle.net/2433/41480</a>
 <br>

@@ -123,9 +123,9 @@ Homology of quot-schemes, blowup formulas and Fock spaces
 <li><a name="gakkai"></a>97年春日本数学会学会における幾何学賞授賞記念講演「母空間とstring duality」
 
 <ul>
-<li><a href="TeX/gakkai.ps.gz"> 予稿 (gzipped PS file 85134 bytes) </a>
+<li><a href="TeX/gakkai.pdf"> 予稿 (PDF) </a>
 
-<li><a href="TeX/OHP.ps.gz"> OHPシート (gzipped ps file 107087 bytes)</a>
+<li><a href="TeX/OHP.pdf"> OHPシート (PDF)</a>
 
 <li><a href="Talks/19970404.html">仮想質問集 (協力 H.Ohta)</a>
 <font color="#ff0000">☆お薦め☆</font>
@@ -147,7 +147,11 @@ Homology of quot-schemes, blowup formulas and Fock spaces
 <hr>
 
 <address>
-<a href="mailto:nakajima@math.kyoto-u.ac.jp">nakajima@math.kyoto-u.ac.jp</a>
+#ifdef JAPAN
+<a href="nakajima-j.html">連絡先はトップページの末尾をご覧ください</a>
+#else
+<a href="nakajima.html">Contact information is at the bottom of the home page.</a>
+#endif
 </address>
 
 

@@ -1997,7 +1997,7 @@ Towards derived category of coherent sheaves on quiver varieties
 <a href="http://www.icm2002.org.cn/B/Invited_Lectures.htm">List of invited speakers</a>
 <ul>
 <li>Geometric construction of representations of affine algebras,
-<a href="TeX/ICM2002OHP.ps.gz">gzipped postscript file</a> for OHP sheets
+<a href="TeX/ICM2002OHP.pdf">PDF</a> for OHP sheets
 </ul>
 
 <li> Aug. 29 - Sep. 2, <a href="http://www.icm2002.org.cn/E/satel_18.htm">Satellite conference, Algebra</a>, Suzhou Univ,
@@ -2006,7 +2006,7 @@ Extremal modules of quantum affine algebras
 <li> 9月25日 - 28日, 日本数学会, 島根大学
 <li> 11月12日 - 15 日, <a href="http://math.josai.ac.jp/~iida/hyosym/2002/contents.html">表現論シンポジウム</a>, 富士ハイツ (新幹線新富士駅よりタクシーで15分), 
 <ul>
-<li>量子アファン環の結晶基底と両側セル, 2002年表現論シンポジウム予稿, <a href="TeX/jhyougen.ps.gz">gzipped postscript file</a>(= OHP sheets)
+<li>量子アファン環の結晶基底と両側セル, 2002年表現論シンポジウム予稿, <a href="TeX/jhyougen.pdf">PDF</a>(= OHP sheets)
 </ul>
 
 <li> 11月25日 - 29日, 細野忍さんの集中講義, 京都大学
@@ -2079,9 +2079,9 @@ Quiver varieties and crystals
 <li> 1月17日～21日,<a href="http://www.kurims.kyoto-u.ac.jp/~kenkyubu/proj99/indexj.html#second">可積分系と代数幾何学</a>, 数理研, は出席の予定
 <li> 3月27日～30日, 日本数学会, 早稲田大学理工学部
 <ul> 3月28日, 2000年度日本数学会春季賞に関連するもの
-<li><a href="TeX/jsyunki.ps.gz">予稿集原稿</a>,
-<li><a href="TeX/OHP_sheets.ps.gz">OHPシート</a>,
-<li><a href="TeX/jsuugaku.ps.gz">雑誌「数学」原稿</a>(gzipped ps files)
+<li><a href="TeX/jsyunki.pdf">予稿集原稿</a>,
+<li><a href="TeX/OHP_sheets.pdf">OHPシート</a>,
+<li><a href="https://www.jstage.jst.go.jp/article/sugaku1947/52/4/52_4_337/_pdf/-char/ja">「箙多様体と量子アファイン環」『数学』掲載版（PDF、J-STAGE）</a>
 </ul>
 
 <li> 4月14日～7月7日(毎週金曜日), 京都大学, <a href="Lecture/00_Kika1.html">幾何学I</a>の授業
@@ -2090,14 +2090,14 @@ Quiver varieties and crystals
 #ifdef JAPAN
 <li>6月12日(午後)～6月16日午前, <a href="http://www.math.kobe-u.ac.jp/HOME/mhsaito/rims2000.html">数理研, 超弦理論にかかわる代数幾何と可積分系</a>
 <ul>
-<li><a href="TeX/blowup.ps.gz">
+<li><a href="TeX/blowup.pdf">
 Moduli of sheaves on blown-up surfaces
 </a>, to appear RIMS Ko-kyu-roku.
 Proceedings of RIMS Project 1999/2000
 </ul>
 <li> 6月30日～7月2日, 第3回代数群と量子群の表現論,  関西学院千刈セミナーハウス, 
 <ul><li>報告集原稿, 箙多様体とquantum affine algebras
-<a href="TeX/shoji.ps.gz">postscript file</a>, <a href="TeX/shoji.pdf">pdf</a>
+<a href="TeX/shoji.pdf">PDF</a>
 </ul>
 #endif
 
@@ -2134,8 +2134,7 @@ On McKay correspondence</a>
 Nagoya Univ.
 <ul><li>``$t$-analogue of the $q$-characters of finite dimensional
 representations of quantum affine algebras'', 
-<a href="TeX/QcharOHP.ps.gz">OHP sheets</a>
-(gzipped ps file)
+<a href="TeX/QcharOHP.pdf">OHP sheets (PDF)</a>
 </ul>
 <li> Sep. 10 - 17, <a href="http://www.amsta.leeds.ac.uk/~pmtwc/quiver/">Summer School Geometry of quiver representations and preprojective algebras, Univ. of Sussex, U.K.</a>, Quiver varieties and quantum affine algebras, I,II, III
 #ifdef JAPAN
@@ -2147,7 +2146,7 @@ representations of quantum affine algebras'',
 
 <li> 10月24日～27日, 城崎代数幾何シンポジウム
 <ul><li>報告集原稿, Introduction to Quiver varieties--箙多様体入門,
-<a href="TeX/jkinosaki.ps.gz">postscript file</a>
+<a href="TeX/jkinosaki.pdf">PDF</a>
 </ul>
 <li> 10月29日～11月2日, 第６回複素幾何シンポジウム, 菅平,
 Algorithm computing Betti numbers of quiver varieties
@@ -2319,9 +2318,9 @@ Homology of quot-schemes, blowup formulas and Fock spaces
 <li><a name="gakkai"></a>97年春日本数学会学会における幾何学賞授賞記念講演「母空間とstring duality」
 
 <ul>
-<li><a href="TeX/gakkai.ps.gz"> 予稿 (gzipped PS file 85134 bytes) </a>
+<li><a href="TeX/gakkai.pdf"> 予稿 (PDF) </a>
 
-<li><a href="TeX/OHP.ps.gz"> OHPシート (gzipped ps file 107087 bytes)</a>
+<li><a href="TeX/OHP.pdf"> OHPシート (PDF)</a>
 
 <li><a href="Talks/19970404.html">仮想質問集 (協力 H.Ohta)</a>
 <font color="#ff0000">☆お薦め☆</font>

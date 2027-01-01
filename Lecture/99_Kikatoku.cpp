@@ -46,7 +46,7 @@
 <li>
 数理研講究録原稿 (日本語解説)<a href="../TeX/jquiver.pdf">PDF</a>
 <li>
-<a href="../TeX/jsyunki.dvi.gz">箙多様体と量子アファイン環</a>日本数学会春期賞授賞講演予稿(構成の思想的背景を解説したもの)(dvi file)
+<a href="../TeX/jsyunki.pdf">箙多様体と量子アファイン環</a>日本数学会春期賞授賞講演予稿(構成の思想的背景を解説したもの)(PDF)
 </ul>
 
 <hr>

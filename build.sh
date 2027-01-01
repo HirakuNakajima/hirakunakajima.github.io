@@ -1,5 +1,5 @@
 #!/bin/sh
-# Mac でも GitHub Actions でも sh build.sh で実行。公開するのは _site/ の中身。
+# Ubuntu と GitHub Actions でも sh build.sh で実行。公開するのは _site/ の中身。
 set -eu
 cd "$(dirname "$0")"
 
@@ -35,6 +35,7 @@ fi
 
 # 元の Makefile の CPP / JCPP。途中で Perl が失敗しても検出できるようにする。
 render() {
+    if [ -L "$1" ]; then echo "リンクは処理しません。$1" >&2; exit 1; fi
     src=$1
     dest=$2
     shift 2
@@ -63,7 +64,10 @@ if [ -f index.cpp ]; then
 fi
 rm -f "$out/.pp-tmp"
 
-# 今回の whatsnew.cpp は UTF-8 で、文字コード指定がない。Mac で直接開く場合にも補う。
+# サブフォルダと TeX を含む原稿を同じ出力先に生成する。
+python3 render.py "$out"
+
+# 今回の whatsnew.cpp は UTF-8 で、文字コード指定がない。手元で直接開く場合にも補う。
 if [ -f whatsnew.cpp ]; then
     perl -0777 -pi -e '
         s{<head>}{<head>\n<meta charset="UTF-8">}i unless /charset\s*=/i;
@@ -96,14 +100,9 @@ perl -pi -e '
     s/WHATSNEWLASTEDIT/$date/g;
 ' "$out/nakajima.html" "$out/nakajima-j.html"
 
-# 入り口は指定があれば static/index.html、次に index.cpp の英語版、
-# どちらもない場合は現在の GitHub Pages と同じ英語版トップ。
+# / は今のまま英語のトップページとする。index.cpp は index.en.html と index.ja.html 用。
 if [ ! -f "$out/index.html" ]; then
-    if [ -f "$out/index.en.html" ]; then
-        cp "$out/index.en.html" "$out/index.html"
-    else
-        cp "$out/nakajima.html" "$out/index.html"
-    fi
+    cp "$out/nakajima.html" "$out/index.html"
 fi
 test -s "$out/index.html"
 chmod 755 "$out"

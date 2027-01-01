@@ -1,0 +1,13 @@
+body { max-width: 74rem; margin: 1.5rem auto; padding: 0 1rem; line-height: 1.5; }
+#menu { float: left; width: 14rem; }
+#main { margin-left: 15.5rem; }
+#menu ul { padding-left: 1.2rem; }
+table { border-collapse: collapse; width: 100%; }
+td { padding: .25em .55em; vertical-align: top; }
+td[colspan] { padding-bottom: .85em; }
+td[colspan] strong { display: block; background: #eef3fa; padding: .3em .5em; }
+@media (max-width: 48rem) {
+  #menu { float: none; width: auto; }
+  #main { margin-left: 0; }
+  table { font-size: .9rem; }
+}

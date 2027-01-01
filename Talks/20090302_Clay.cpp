@@ -32,8 +32,8 @@ Lie algebras, and then to that of quantum affine algebras.
 <ul>
 <li>
 Notes for my talks,
-<a href="20090303\ Clay\ 1.pdf">part 1</a>,
-<a href="20090303\ Clay\ 2.pdf">part 2</a>
+<a href="20090303 Clay 1.pdf">part 1</a>,
+<a href="20090303 Clay 2.pdf">part 2</a>
 </ul>
 
 <hr>

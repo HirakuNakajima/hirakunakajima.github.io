@@ -1475,7 +1475,7 @@ Kobe, Japan
 #endif
 <ul>
 <li>Title: Sheaves on ALE spaces and quiver varieties
-<li><a href="Talks/200706Kashiwara">Abstract</a>
+<li><a href="Talks/200706Kashiwara.html">Abstract</a>
 <li><a href="Talks/20070625 Sheaves on ALE spaces and quiver varieties.pdf">pdf</a> file for the talk
 </ul>
 #ifdef JAPAN
@@ -1556,7 +1556,7 @@ workshop in the RIMS International Research project `<a href="http://www.kurims.
 <li>12月8, 9日, <a href="http://www.math.chuo-u.ac.jp/ENCwMATH/">Encounter with Mathematics, Kostant-Sekiguchi correspondence</a>, 中央大学
 <ul>
 <li>タイトル: 1. 超ケーラー多様体入門, 2. インスタントンと巾零軌道
-<li><a href="Talks/200612Encounter">アブストラクト</a>
+<li><a href="Talks/200612Encounter.html">アブストラクト</a>
 <li>講演予稿: <a href="Talks/06_Encounter/Lecture 1.pdf">Lecture 1</a>,
 <a href="Talks/06_Encounter/Lecture 2.pdf">Lecture 2</a>
 </ul>
@@ -1591,7 +1591,7 @@ Representations of Quivers, Singularities and Lie Theory</a>,
 Morningside Center of Mathematics, Chinese Academy of Sciences, Beijing
 <ul>
 <li>Title : Quiver varieties and Kashiwara's crystal, I, II, III
-<li><a href="Talks/200609Beijing">Abstract</a>
+<li><a href="Talks/200609Beijing.html">Abstract</a>
 </ul>
 <li>Aug. 10 -- 21, ICTP
 #ifdef JAPAN

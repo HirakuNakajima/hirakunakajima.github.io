@@ -182,10 +182,15 @@ is available.
 <li>290 copies of my book "Lectures on Hilbert schemes of points on surfaces" are sold in 2000.
 (2001/04/27)
 
-<li><a href="TeX/HongKong/hongkong.ps.gz">
+<li><a href="TeX/HongKong/hongkong.pdf">
 Lectures at the University of Hong Kong
 -- a geometric construction of algebras
-</a>(access from H.K.U. only)
+</a>
+#ifdef JAPAN
+（当時は香港大学内のみ。現在は一般公開）
+#else
+(Originally available only at HKU. Now open to everyone.)
+#endif
 (2001/04/05)
 
 #ifdef JAPAN
@@ -618,7 +623,13 @@ I moved to Department of Mathematics, Kyoto University
 #endif
 </ul><hr>
 
-<address>nakajima@math.kyoto-u.ac.jp</address>
+<address>
+#ifdef JAPAN
+<a href="nakajima-j.html">連絡先はトップページの末尾をご覧ください</a>
+#else
+<a href="nakajima.html">Contact information is at the bottom of the home page.</a>
+#endif
+</address>
 
 </body>
 </html>

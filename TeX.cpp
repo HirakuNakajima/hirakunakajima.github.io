@@ -95,12 +95,7 @@ June 12 (Mon)- 16 (Fri), 2000
 
 <li>Lectures at the University of Hong Kong
 -- a geometric construction of algebras
-<a href="TeX/HongKong/hongkong.ps.gz">
-gzipped ps file
-</a>,
-<a href="TeX/HongKong/hongkong.pdf">
-pdf file
-</a>(access from H.K.U., Nagoya U., Kyoto U. only)
+<a href="TeX/HongKong/hongkong.pdf">PDF</a>
 
 #ifdef JAPAN
 <li>箙多様体と量子展開環 (2000年度日本数学会春季賞に関連するもの)

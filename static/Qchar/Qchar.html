@@ -1,0 +1,117 @@
+<head>
+<title> t--analog of q--characters
+</title>
+</head>
+
+<body bgcolor=
+
+
+"#ffffff">
+
+
+
+<h1>
+t--analog of q--characters
+</h1><p>
+
+<div align="right">
+
+<a href="../index.html">Return back to Top Page</a>
+
+</div>
+
+<h2>Introduction</h2>
+
+`Qchar' is the C program for the computation of the <img src="../cgi-bin/mimetex.cgi?t">-analog of <img src="../cgi-bin/mimetex.cgi?q">-characters of level <img src="../cgi-bin/mimetex.cgi?0"> fundamental representations of the quantum loop algebra
+<img src="../cgi-bin/mimetex.cgi?{\mathbf U}_q({\mathbf L}{\mathfrak g})"> associated with a 
+a simple Lie algebra <img src="../cgi-bin/mimetex.cgi?\mathfrak g"> of type <img src="../cgi-bin/mimetex.cgi?ADE">.
+
+<img src="../cgi-bin/mimetex.cgi?t">-analog of <img src="../cgi-bin/mimetex.cgi?q">-characters <img src="../cgi-bin/mimetex.cgi?\chi_{q,t}"> were introduced by myself in
+
+<ul>
+<li> <img src="../cgi-bin/mimetex.cgi?t">-analogue of the <img src="../cgi-bin/mimetex.cgi?q">-characters of finite dimensional representations of quantum affine algebras, in ``Physics and Combinatorics'', Proceedings of the Nagoya 2000 International Workshop, World Scientific, 2001, 195--218. 
+<li>  Quiver varieties and <img src="../cgi-bin/mimetex.cgi?t">--analogs of <img src="../cgi-bin/mimetex.cgi?q">--characters of quantum affine algebras, Ann. of Math. 160 (2004), 1057--1097.
+</ul>
+
+There is a combinatorial algorithm to compute <img src="../cgi-bin/mimetex.cgi?\chi_{q,t}"> for any simple
+<img src="../cgi-bin/mimetex.cgi?{\mathbf U}_q({\mathbf L}{\mathfrak g})">-module. It is based on the study
+of perverse sheaves on graded/cyclic quiver varieties. 
+
+The algorithm is roughly separted into three steps:
+<ol>
+<li> Compute <img src="../cgi-bin/mimetex.cgi?\chi_{q,t}"> for level <img src="../cgi-bin/mimetex.cgi?0"> fundamental modules.
+<li> Compute <img src="../cgi-bin/mimetex.cgi?\chi_{q,t}"> for standard modules <img src="../cgi-bin/mimetex.cgi?M(P)">.
+<li> Compute <img src="../cgi-bin/mimetex.cgi?\chi_{q,t}"> for simple modules <img src="../cgi-bin/mimetex.cgi?L(P)">.
+</ol>
+
+The program `Qchar' is for the step 1. The step 2 is a twisted
+multiplication of <img src="../cgi-bin/mimetex.cgi?\chi_{q,t}"> of level <img src="../cgi-bin/mimetex.cgi?0"> fundamental modules. The
+step 3 is analog of the definition of Kazhdan-Lusztig polynomials.
+
+<p>
+The accompanied program `q2c' computes the ordinary character of
+the restriction of the level <img src="../cgi-bin/mimetex.cgi?0"> fundamental module to the
+<img src="../cgi-bin/mimetex.cgi?{\mathbf U}_q(\mathfrak g)">-module.
+
+<h2>Installation</h2>
+
+<ol>
+<li> Download <a href="Qchar.tgz">Qchar.tgz</a>
+<li> % tar xzvf Qchar.tgz
+<li> Edit Makefile according to your system.
+<li> % make all
+</ol>
+
+(I have compiled with `gcc'. I do not know about other C's.)
+
+For <img src="../cgi-bin/mimetex.cgi?E_8">:
+
+<p><img src="../cgi-bin/mimetex.cgi?\begin{matrix}7 & -- & 6 & -- & 5 & -- & 4 & -- & 3 & -- & 2 & -- & 1 \\  &&&    & | &&&&&&&&&& \\  &&&    & 8 &&&&&&&&&& \end{matrix}"><p>
+
+Required Memory <p>
+
+<img src="../cgi-bin/mimetex.cgi?5^\mathrm{th}"> level <img src="../cgi-bin/mimetex.cgi?0"> : 120GByte<p>
+<img src="../cgi-bin/mimetex.cgi?4^\mathrm{th}"> level <img src="../cgi-bin/mimetex.cgi?0"> : 2.6GByte<p>
+<img src="../cgi-bin/mimetex.cgi?6^\mathrm{th}"> level <img src="../cgi-bin/mimetex.cgi?0"> : 120MByte
+
+<p>
+The most important parameters are LENMAX and MAX_NUM_TERMS.
+
+<h2>Usage</h2>
+For example, for a computation of the first level <img src="../cgi-bin/mimetex.cgi?0"> fundamental
+module of <img src="../cgi-bin/mimetex.cgi?E_6">, we type
+
+<p>
+% ./E6 1,0,1
+<p>
+In general, 
+<p>
+% ./E6 a,b,c,d,e,f,... 
+<p>
+computes the <img src="../cgi-bin/mimetex.cgi?\chi_{q,t}"> starting
+<p><img src="../cgi-bin/mimetex.cgi?Y_{a,q^b}^c Y_{d,q^e}^f ..."><p>
+
+But when <img src="../cgi-bin/mimetex.cgi?\chi_{q,t}"> contains an <img src="../cgi-bin/mimetex.cgi?\ell">-dominant monomial other than <img src="../cgi-bin/mimetex.cgi?\ell">-highest ones, the answer is not guaranteed. Level <img src="../cgi-bin/mimetex.cgi?0"> fundamental modules are known to have no <img src="../cgi-bin/mimetex.cgi?\ell">-dominant monomials other than <img src="../cgi-bin/mimetex.cgi?\ell">-highest.
+
+There are various options. Just type 
+<p>
+% ./E6
+<p>
+to see the usage.
+<p>
+To get the ordinary character from the q-character,
+
+<ol>
+<li> % ./E6 -f 1,0,1 (This store the date to files.)
+<li> % ./E6_q2c 1,0,1
+</ol>
+
+
+<hr>
+<address>
+<a href="mailto:nakajima@math.kyoto-u.ac.jp">nakajima@math.kyoto-u.ac.jp</a>
+</address>
+
+
+</body>
+</html>

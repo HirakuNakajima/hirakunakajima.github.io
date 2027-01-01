@@ -362,9 +362,6 @@ on Arithmetic, Geometry, and Physics</a>, Aug. 9 - 13, 5 x 90 minutes Lectures a
    </ul>
    <li><a name="titech2020">Jun. 22 - 26, Intensive Lectures at Tokyo Insitute of Technology via Zoom, June 22 - 26, 2020</a>
    <ul>
-   <li>The password is unset today (June 23). Use the same id as yesterday without password to enter the meeting room.
-   </ul>
-   <ul>
    <li>Theme : Mathematical Definition of Coulomb branches of 3d supersymmetric gauge theories
    <li><a href="Lecture/20_titech/R2前期集中講義(中島先生)_20200605.pdf" target="_blanck">
    Lecture Time Table</a>
@@ -1921,7 +1918,7 @@ Cortona, Italy, <a href="Talks/200306_cor.html">Instanton counting on blowups</a
 <li> 6月21日～22日, <a href="http://pweb.cc.sophia.ac.jp/~tos-naka/6-raq.html">
 第6回 代数群と量子群の表現論研究集会</a>, 上智軽井沢セミナーハウス,
 <ul>
-<li><a href="Talks/200304.html">インスタントンの数え上げ -- ４次元ゲージ理論と可積分系</a>, 報告集原稿 <a href="TeX/daisuugun.ps.gz">ps file</a>, <a href="TeX/daisuugun.pdf">pdf file</a></ul>
+<li><a href="Talks/200304.html">インスタントンの数え上げ -- ４次元ゲージ理論と可積分系</a>, 報告集原稿 <a href="TeX/daisuugun.pdf">PDF</a></ul>
 
 <li> 6月23日～27日, 東北大学集中講義, <a href="Talks/200306.html">インスタントンの数え上げ</a>
 #endif
@@ -1938,8 +1935,7 @@ CRM, University of Montreal, Montreal, Canada, Instanton counting on blowup. I, 
 #endif
 <ul>
 <li>Problems on quiver varieties
-<a href="TeX/kika03.pdf">pdf file</a>,
-<a href="TeX/kika03.ps.gz">gzipped postscript file</a>
+<a href="TeX/kika03.pdf">PDF</a>
 </ul>
 #ifdef JAPAN
 <li> 8月25日～9月7日, Jonathan Beck 京都訪問
@@ -2071,8 +2067,7 @@ Quiver varieties and crystals
 開 Calabi-Yau 多様体への代数幾何と弦理論からのアプローチ</a>,
 北海道大学, 箙多様体とMcKay対応
 <ul><li>報告集原稿, Quiver varieties and McKay correspondence
-<a href="TeX/hokkaido.ps.gz">gzipped ps</a>,
-<a href="TeX/hokkaido.pdf">pdf</a>
+<a href="TeX/hokkaido.pdf">PDF</a>
 </ul>
 #endif
 </ul>
@@ -2189,7 +2184,7 @@ Quiver varieties and quantum affine algebras
 
 <li>8月17日～8月20日, 群の表現および非可換調和解析研究集会, 数理研
 <ul>
-<li>Quiver varieties and finite dimensional representations of quantum affine algebras, <a href="TeX/jquiver.ps.gz">(gzipped ps file)</a>, <a href="TeX/jquiver.pdf">(pdf file)</a>, 数理研講究録1124
+<li>Quiver varieties and finite dimensional representations of quantum affine algebras, <a href="TeX/jquiver.pdf">PDF</a>, 数理研講究録1124
 </ul>
 #endif
 

@@ -55,15 +55,13 @@ OHP sheets, Articles (papers not published in journals, exercises for classes, e
 The 50th Geometry Symposium, Hokkaido Univ. 2003 Aug.
 #endif
 <ul>
-<li><a href="TeX/kika03.pdf">pdf file</a>,
-<a href="TeX/kika03.ps.gz">gzipped postscript file</a>
+<li><a href="TeX/kika03.pdf">PDF</a>
 </ul>
 
 #ifdef JAPAN
 <li>インスタントンの数え上げ -- Nekrasovの予想, 戸田階層, blowup公式,
 第6回 代数群と量子群の表現論研究集会報告集原稿, 
- <a href="TeX/daisuugun.ps.gz">gzipped ps</a>,
- <a href="TeX/daisuugun.pdf">pdf</a>,
+ <a href="TeX/daisuugun.pdf">PDF</a>,
 2003年6月 
 #endif
 
@@ -83,8 +81,7 @@ ICM2002, Beijing, 2002 Aug.
 #else
 Proceeding of `Open Calabi-Yau manifolds -- approaches from algebraic geometry and string theory', 2001 Dec., Hokkaido,
 #endif
-<a href="TeX/hokkaido.ps.gz">gzipped ps</a>,
-<a href="TeX/hokkaido.pdf">pdf</a>
+<a href="TeX/hokkaido.pdf">PDF</a>
 
 <li>Moduli of sheaves on blown-up surfaces,
 <a href="http://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1232-2.pdf">pdf file</a>,
@@ -123,7 +120,7 @@ International Workshop on Physics and Combinatorics 2000, Nagoya, 2000 Aug.
 <a href="TeX/jkinosaki.ps.gz">postscript file</a>,
 城崎代数幾何シンポジウム, 2000年10月
 
-<li>Quiver varieties and finite dimensional representations of quantum affine algebras</a>(gzipped ps file), <a href="TeX/jquiver.pdf">(pdf file)</a>, 数理研講究録1124, 群の表現および非可換調和解析研究集会, 数理研, 1999年8月
+<li>Quiver varieties and finite dimensional representations of quantum affine algebras, <a href="TeX/jquiver.pdf">PDF</a>, 数理研講究録1124, 群の表現および非可換調和解析研究集会, 数理研, 1999年8月
 #endif
 
 #ifdef JAPAN

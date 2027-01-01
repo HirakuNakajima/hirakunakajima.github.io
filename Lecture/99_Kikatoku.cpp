@@ -44,8 +44,7 @@
 <ul>
 <li><a href="quiver.dvi.gz">Quiver varieties and finite dimensional representations of quantum affine algebras</a>(dvi file)
 <li>
-数理研講究録原稿 (日本語解説)<a href="../TeX/jquiver.ps.gz">(ps file)</a>,
-<a href="../TeX/jquiver.pdf">(pdf file)</a>
+数理研講究録原稿 (日本語解説)<a href="../TeX/jquiver.pdf">PDF</a>
 <li>
 <a href="../TeX/jsyunki.dvi.gz">箙多様体と量子アファイン環</a>日本数学会春期賞授賞講演予稿(構成の思想的背景を解説したもの)(dvi file)
 </ul>
@@ -181,6 +180,4 @@ Birkh\"auser
 <a name="レポート"></a><h2>レポートについて</h2>
 授業の単位が欲しいものは, 2月4日(金)までにレポートを提出すること. 内容は, 授業中に説明したとおり. また, 授業の感想も書いてもらえると幸いです.
 
-<hr><address>
-<a href="mailto:nakajima@kusm.kyoto-u.ac.jp">nakajima@kusm.kyoto-u.ac.jp</a>
-</address>
+<hr><address><a href="../nakajima-j.html">連絡先はトップページの末尾をご覧ください</a></address>

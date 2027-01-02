@@ -177,7 +177,7 @@ d e_i = Σ_{j=1}^3 ω_i^j e_j で定義する. ω = (ω_i^j) は, 交代行列�
 <hr>
 
 <a name="1213"></a><h2>12月13日にやったこと</h2>
-<a href="99_Bibunkika/s-exam.dvi.gz">問題のdvi file</a>
+<a href="99_Bibunkika/s-exam.pdf">問題（PDF）</a>
 <br>
 解答は掲示板を参照のこと
 <hr>
@@ -237,9 +237,9 @@ d e_i = Σ_{j=1}^3 ω_i^j e_j で定義する. ω = (ω_i^j) は, 交代行列�
 <hr>
 
 <a name="試験"></a><h2>試験問題</h2>
-<a href="99_Bibunkika/exam.dvi.gz">問題のdvi file</a>
+<a href="99_Bibunkika/exam.pdf">問題（PDF）</a>
 <br>
-<a href="99_Bibunkika/kaitou.dvi.gz">解答のdvi file</a>
+<a href="99_Bibunkika/kaitou.pdf">解答（PDF）</a>
 
 <hr>
 <a name="合格"></a><h2>合格者氏名と講評</h2>

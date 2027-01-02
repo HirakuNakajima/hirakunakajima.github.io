@@ -91,7 +91,7 @@ hyperKaehler多様体について考察します.
 dω<sub>I</sub> = dω<sub>J</sub> = dω<sub>K</sub> = 0としても同値である.
 </ul>
 </ul>
-<a href="01_Kikatoku/01-02.ps">講義の補足ノート</a>(ps file)
+<a href="01_Kikatoku/01-02.pdf">講義の補足ノート（PDF）</a>
 
 <hr>
 <a name="0508"></a><h2>5月8日にやったこと</h2>
@@ -100,7 +100,7 @@ dω<sub>I</sub> = dω<sub>J</sub> = dω<sub>K</sub> = 0としても同値であ�
 <li>Lie群の多様体への作用
 <li>slice定理
 </ul>
-<a href="01_Kikatoku/03-06.ps">講義の補足ノート</a>(ps file)
+<a href="01_Kikatoku/03-06.pdf">講義の補足ノート（PDF）</a>
 
 <ul>
 <li>symplectic多様体へのLie群の作用に関する運動量写像 μ:M → g<sup>*</sup>
@@ -118,7 +118,7 @@ dω<sub>I</sub> = dω<sub>J</sub> = dω<sub>K</sub> = 0としても同値であ�
 <li>μ<sub>C</sub> = μ<sub>J</sub> + iμ<sub>K</sub>が複素構造 I に関して正則写像となる
 </ul>
 
-<a href="01_Kikatoku/7-10.ps">講義の補足ノート</a>(ps file)
+<a href="01_Kikatoku/7-10.pdf">講義の補足ノート（PDF）</a>
 
 <hr>
 <a name="0522"></a><h2>5月22日にやったこと</h2>
@@ -164,7 +164,7 @@ dω<sub>I</sub> = dω<sub>J</sub> = dω<sub>K</sub> = 0としても同値であ�
 </ol>
 <li>系(Kempf-Ness) μ<sup>-1</sup>(0)/G = { 閉なG<sup>C</sup>軌道の全体 }
 </ul>
-<a href="01_Kikatoku/11.ps">講義の補足ノート</a>(ps file)
+<a href="01_Kikatoku/11.pdf">講義の補足ノート（PDF）</a>
 
 <hr>
 <a name="0612"></a><h2>6月12日にやったこと</h2>
@@ -194,7 +194,7 @@ V//G<sup>C</sup> = Spec A(V)<sup>G<sup>C</sup></sup>と定義する. アファ�
 </ul>
 <li>Hilbert-Mumfordの判定法: x∈Vとし, YをG<sup>C</sup>xに含まれるG<sup>C</sup>不変な閉集合とする. このとき群準同型 λ:G<sup>C</sup>→C<sup>*</sup>と点y∈Yであって lim<sub>t→0</sub> λ(t)x = yとなるものが存在する.
 </ul>
-<a href="01_Kikatoku/12-13.ps">講義の補足ノート</a>(ps file)
+<a href="01_Kikatoku/12-13.pdf">講義の補足ノート（PDF）</a>
 
 <hr>
 <a name="0619"></a><h2>6月19日にやったこと</h2>

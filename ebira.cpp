@@ -79,8 +79,8 @@ geometric invariant theory を使って安定な点だけを取り出すこと�
 <p>
 箙/quiverの絵は次を見てください.
 <ul>
-<li><a href="ebira-tayoutai.ps.gz">
-論文「箙多様体とカッツ・ムーディ・リー環 」(Post Script) </a>
+<li><a href="ebira-tayoutai.pdf">
+論文「箙多様体とカッツ・ムーディ・リー環」（PDF）</a>
 <li><a href="http://www.cabm.rutgers.edu/~hooper/miniatures/bill/rap00023.html">
 Archer, Quiver at Hip</a>
 <li><a href="http://www.methodsusa.com/morearch.htm">

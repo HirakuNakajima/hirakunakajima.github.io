@@ -44,7 +44,7 @@ $\mathbb R^3$ の中の曲面 $M$ は, その平均曲率が $0$ であるとき
 12月9日(火)
 <br>
 <ul>
-<li><a href="97_Tenbou/12-09.ps.gz"> 演習問題</a>
+<li><a href="97_Tenbou/12-09.pdf">演習問題（PDF）</a>
 <li><a href="97_Tenbou/minimal.ms">極小曲面の例 (Maple program)</a>
 <p>使い方: <br>
 1. Program を save する. (file name = minimal.ms)<br>
@@ -58,13 +58,13 @@ $\mathbb R^3$ の中の曲面 $M$ は, その平均曲率が $0$ であるとき
 12月16日(火)
 <br>
 <ul>
-<li><a href="97_Tenbou/12-16.ps.gz"> 演習問題</a>
+<li><a href="97_Tenbou/12-16.pdf">演習問題（PDF）</a>
 </ul>
 
 1月13日(火)
 <br>
 <ul>
-<li><a href="97_Tenbou/01-13.ps.gz"> 演習問題</a>
+<li><a href="97_Tenbou/01-13.pdf">演習問題（PDF）</a>
 <li><a href="97_Tenbou/minimal2.mws">Weierstrass表示の絵の例 (Maple program)</a>
 <p> 何故かよく分からないのですが, 前のものとfileの形式が違うようです. minimal2.mwsと言う名前でsaveしてから上と同様に実行してみてください.
 </ul>

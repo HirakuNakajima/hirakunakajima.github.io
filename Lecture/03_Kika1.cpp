@@ -107,7 +107,7 @@
 <li>例. 射影空間上の関数 f([x<sub>0</sub>,...,x<sub>n</sub>]) = x<sub>0</sub><sup>2</sup>/ x<sub>0</sub><sup>2</sup>+ ... + x<sub>n</sub><sup>2</sup>
 </ul>
 
-演習問題 <a href="03_Kika1/kika1.pdf">pdf</a>, <a href="03_Kika1/kika1.ps.gz">gzipped postscript</a>
+演習問題 <a href="03_Kika1/kika1.pdf">PDF</a>
 
 <hr>
 <a name="0423"></a><h2>4月23日にやったこと</h2>
@@ -123,7 +123,7 @@
 <li>接ベクトルの全体を接空間といい, T<sub>p</sub> M で表わす.
 </ul>
 
-演習問題 <a href="03_Kika1/kika2.pdf">pdf</a>, <a href="03_Kika1/kika2.ps.gz">gzipped postscript</a>
+演習問題 <a href="03_Kika1/kika2.pdf">PDF</a>
 
 <hr>
 <a name="0430"></a><h2>4月30日にやったこと</h2>
@@ -138,7 +138,7 @@
 <li> F : M --> N がはめ込み, 埋め込み, 沈め込み, であることの定義
 </ul>
 
-演習問題 <a href="03_Kika1/kika3.pdf">pdf</a>, <a href="03_Kika1/kika3.ps.gz">gzipped postscript</a>
+演習問題 <a href="03_Kika1/kika3.pdf">PDF</a>
 
 <hr>
 <a name="0507"></a><h2>5月7日にやったこと</h2>
@@ -151,7 +151,7 @@
 <li> S ⊂ M が部分多様体であることと, Sの各点の回りのMの座標(x<sub>1</sub>,...,x<sub>n</sub>)で, Sが局所的に x<sub>d+1</sub> = ... = x<sub>n</sub> = 0 と表されるものがあることは同値である. (d = dim S)
 </ul>
 
-演習小テスト問題と略解 <a href="03_Kika1/s-exam1.pdf">pdf</a>, <a href="03_Kika1/s-exam1.ps.gz">gzipped postscript</a>
+演習小テスト問題と略解 <a href="03_Kika1/s-exam1.pdf">PDF</a>
 
 <hr>
 <a name="0514"></a><h2>5月14日にやったこと</h2>
@@ -165,7 +165,7 @@
 <li>C<sup>∞</sup>級写像 F: (-ε, ε) × M → M であって, F(0,p) = p を満たすものがあるとき, ∂/∂t F(t,p) |<sub>t=0</sub> = X<sub>p</sub>によって M 上のベクトル場 X が定まる. その例として S<sup>2</sup> のz軸の回りの回転, T<sup>2</sup>の平行移動から決まるベクトル場
 </ul>
 
-演習問題 <a href="03_Kika1/kika4.pdf">pdf</a>, <a href="03_Kika1/kika4.ps.gz">gzipped postscript</a>
+演習問題 <a href="03_Kika1/kika4.pdf">PDF</a>
 
 <hr>
 <a name="0521"></a><h2>5月21日にやったこと</h2>
@@ -177,7 +177,7 @@
 <li>局所1パラメータ変換群を用いると Xf = lim<sub>t→0</sub>1/t×(φ<sub>t</sub><sup>*</sup>f - f)で与えられる.
 </ul>
 
-演習問題 <a href="03_Kika1/kika5.pdf">pdf</a>, <a href="03_Kika1/kika5.ps.gz">gzipped postscript</a>
+演習問題 <a href="03_Kika1/kika5.pdf">PDF</a>
 
 <hr>
 <a name="0528"></a><h2>5月28日にやったこと</h2>
@@ -199,11 +199,11 @@
 行列の交換子のもとで, 上の線形部分空間が閉じていることが分かる.
 </ul>
 
-演習問題 <a href="03_Kika1/kika6.pdf">pdf</a>, <a href="03_Kika1/kika6.ps.gz">gzipped postscript</a>
+演習問題 <a href="03_Kika1/kika6.pdf">PDF</a>
 
 <hr>
 <a name="0604"></a><h2>6月4日にやったこと</h2>
-演習小テスト問題と略解 <a href="03_Kika1/s-exam2.pdf">pdf</a>, <a href="03_Kika1/s-exam2.ps.gz">gzipped postscript</a>
+演習小テスト問題と略解 <a href="03_Kika1/s-exam2.pdf">PDF</a>
 
 <hr>
 <a name="0611"></a><h2>6月11日にやったこと</h2>
@@ -220,11 +220,11 @@
 <li><font color="#ff0000">定理</font>. H ⊂ G が部分群であり, 部分多様体でもあると, G/H に自然な射影 π: G → G/H, 作用 G x G/H → G/H がC<sup>∞</sup>級になるように, C<sup>∞</sup>級多様体の構造を入れることができる.
 </ul>
 
-演習問題 <a href="03_Kika1/kika7.pdf">pdf</a>, <a href="03_Kika1/kika7.ps.gz">gzipped postscript</a>
+演習問題 <a href="03_Kika1/kika7.pdf">PDF</a>
 
 <hr>
 <a name="0625"></a><h2>6月25日にやったこと</h2>
-演習問題 <a href="03_Kika1/kika8.pdf">pdf</a>, <a href="03_Kika1/kika8.ps.gz">gzipped postscript</a>
+演習問題 <a href="03_Kika1/kika8.pdf">PDF</a>
 
 <hr>
 <a name="0702"></a><h2>7月2日にやったこと</h2>
@@ -254,7 +254,7 @@
 <li>応用. パラコンパクトな多様体は, リーマン計量を持つ.
 </ul>
 
-演習問題 <a href="03_Kika1/kika9.pdf">pdf</a>, <a href="03_Kika1/kika9.ps.gz">gzipped postscript</a>
+演習問題 <a href="03_Kika1/kika9.pdf">PDF</a>
 
 <hr>
 <a name="0709"></a><h2>7月9日にやったこと</h2>
@@ -278,11 +278,11 @@
 </ul>
 </ul>
 
-演習第３回小テスト問題と略解 <a href="03_Kika1/s-exam3.pdf">pdf</a>, <a href="03_Kika1/s-exam3.ps.gz">gzipped postscript</a>
+演習第３回小テスト問題と略解 <a href="03_Kika1/s-exam3.pdf">PDF</a>
 
 <hr>
 <a name="試験問題"></a><h2>試験問題</h2>
-<a href="03_Kika1/exam.pdf">pdf file</a>, <a href="03_Kika1/exam.ps.gz">gzipped postscript file</a>
+<a href="03_Kika1/exam.pdf">PDF</a>
 
 <hr>
 <a name="合格者発表と講評"></a><h2>合格者発表と講評</h2>

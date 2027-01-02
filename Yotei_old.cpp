@@ -1856,7 +1856,7 @@ Representations of Algebraic Groups, Quantum Groups, and Lie Algebras</a>,
 Utah, Snowbird
 <ul>Instanton counting
 <li><a href="http://at.yorku.ca/cgi-bin/amca/camt-36">abstract</a>
-<li>OHP, <a href="TeX/snowbird_ohp.ps.gz">gzipped ps</a>, <a href="TeX/snowbird_ohp.pdf">pdf</a>
+<li>OHP, <a href="TeX/snowbird_ohp.pdf">PDF</a>
 </ul>
 #ifdef JAPAN
 <li> 6月15日, 京大微分トポロジーセミナー,  Donaldson不変量の壁越え公式とNekrasovの分配関数
@@ -1941,8 +1941,8 @@ CRM, University of Montreal, Montreal, Canada, Instanton counting on blowup. I, 
 <li> 8月25日～9月7日, Jonathan Beck 京都訪問
 <li> 9月24日～27日, <a href="http://wwwsoc.nii.ac.jp/msj6/">日本数学会2003年度秋季総合分科会</a>, 千葉大学, 企画特別講演, 9月26日13:00～14:00, 幾何学と表現論
 <ul>
-<li>予稿集, <a href="TeX/jkikaku.ps.gz">postscript file</a>, <a href="TeX/jkikaku.pdf">pdf file</a>
-<li>OHP sheets, <a href="TeX/JKikaku_OHP.ps.gz">postscript file</a>, <a href="TeX/JKikaku_OHP.pdf">pdf file</a>
+<li>予稿集, <a href="TeX/jkikaku.pdf">PDF</a>
+<li>OHP sheets, <a href="TeX/JKikaku_OHP.pdf">PDF</a>
 #endif
 </ul>
 #ifdef JAPAN
@@ -1955,7 +1955,7 @@ Quantum Periods - Primitive Forms, Topological Strings and Related Topics-
 <a href="http://www.kyoto-u.ac.jp/Official/forum/buhin/031010_2.htm">
 玉城講演会</a>
 <ul>箙の表現とルート系
-<li><a href="TeX/tamaki.ps.gz">OHP sheets</a>(gzipped ps)
+<li><a href="TeX/tamaki.pdf">OHP sheets (PDF)</a>
 </ul>
 <li> 11月25日～11月28日,
 <a href="http://www.math.nagoya-u.ac.jp/~hayashi/workshop.html">時代精神としての数理物理</a>, 名古屋大学経済学部
@@ -2020,8 +2020,8 @@ Extremal modules of quantum affine algebras
 <li> March, <a href="http://147.8.101.91/~math/imr/imr.html">
 Program on Lie groups 2001,
 The University of Hong-Kong</a>,
-<a href="TeX/hongkong_ann.ps.gz">
-Lecture Announcement
+<a href="TeX/hongkong_ann.pdf">
+Lecture Announcement (PDF)
 </a>
 #ifdef JAPAN
 <li> 4月23日 - 27日, 名古屋大学集中講義, <a href="Talks/20010423.html"> 幾何学的な表現の構成</a> 

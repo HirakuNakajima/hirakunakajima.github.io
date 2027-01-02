@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>canvas{max-width:100%;height:auto}</style>
+
+    <meta charset="utf-8" />
+    <title>Two sphere</title>
+    <style>
+      * { padding: 0; margin: 0; }
+      canvas { background: #fff; display: block; margin: 0 auto; }
+    </style>
+</head>
+<body>
+
+<script>
+  // JavaScript code goes here
+   const canvas = document.createElement('canvas');
+const context = canvas.getContext('2d');
+canvas.width = 500;
+canvas.height = 500;
+document.body.appendChild(canvas);
+
+// 円運動の中心座標。
+// 今回はcanvasの真ん中を中心に移動する。
+const centerX = 250;
+const centerY = 250;
+
+// 円を描画する中心からの距離。
+const distanceFromCenter = 150;
+
+// 表示する円のサイズ。
+const circleSize = 10;
+
+// 変化させていくパラメータ。
+// angleRadを増加させていき、
+// それに伴いxとyが変化していくようにする。
+let x = centerX;
+let y = centerY;
+let angleRad = 0;
+
+// メインループ
+function loop(timestamp) {
+  // 描画内容を消去する。
+  context.clearRect(0, 0, canvas.width, canvas.height);
+
+  //context.beginPath();
+  //context.arc(centerX, centerY, distanceFromCenter, 0, Math.PI * 2);
+  //context.strokeStyle = 'rgb(0, 0, 0)'; // 青色
+  //context.stroke();
+
+  // angleRadを1度ずつ変化させていく。
+  // 1度はMath.PI/180ラジアン。
+  angleRad += 1 * Math.PI / 180;
+
+  // ここで座標を変化させていく。
+  x = distanceFromCenter * Math.cos(angleRad) + centerX;
+  y = distanceFromCenter * Math.sin(angleRad) + centerY;
+
+  // 求めた座標に円を描画する。
+
+  context.beginPath();
+  //context.arc(centerX, y, Math.abs(x-centerX), 0, Math.PI * 2);
+  //context.fillStyle = 'rgb(0, 0, 255)'; // 青色
+  //context.fill();
+
+  context.save();
+  context.beginPath();
+  context.translate(centerX-Math.abs(x-centerX), y-Math.abs(x-centerX)/2);
+  context.scale(Math.abs(x-centerX), Math.abs(x-centerX)/2);
+  context.arc(1, 1, 1, 0, 2 * Math.PI, false);
+
+  context.restore(); // restore to original state
+  context.strokeStyle = 'rgb(255, 0, 0)'; // 青色
+  context.stroke();
+
+  window.requestAnimationFrame(loop);
+}
+
+function ellipse(context, cx, cy, rx, ry){
+        context.save(); // save state
+        context.beginPath();
+
+        context.translate(cx-rx, cy-ry);
+        context.scale(rx, ry);
+        context.arc(1, 1, 1, 0, 2 * Math.PI, false);
+
+        context.restore(); // restore to original state
+        context.stroke();
+}
+
+window.requestAnimationFrame(loop);
+
+</script>
+
+</body>
+</html>

@@ -33,7 +33,7 @@
 
 
 <h2>
-科研費 (中島が代表者のものだけです.)
+科研費（研究代表者）
 </h2>
 
 <p>年度のリンクから、国立情報学研究所の<a href="https://nrid.nii.ac.jp/ja/nrid/1000000201666/">KAKEN</a>で各年度の報告書や課題情報を閲覧できます。</p>
@@ -83,6 +83,17 @@
 <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26K00598/">2026 課題情報</a> & 基盤(B) & 26K00598 & 超対称性ゲージσ模型の真空のモジュライ空間と相対ラングランズ対応 & 3600
 \end{tabular}
 <p>2011年度以降の金額はKAKENの直接経費です。「—」は、年度別の配分額の記載がないことを示します。</p>
+
+<h2 id="buntan">科研費（研究分担者）</h2>
+<p>2016年度から2020年度まで、森脇淳さんが研究代表者を務めた基盤研究（S）「<a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-16H06335/">数理物理学の観点からの代数幾何学の新展開</a>」（課題番号 16H06335）に研究分担者として参加しました。</p>
+<ul>
+<li>実績報告書　<a href="https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-16H06335/16H063352016jisseki/">2016年度</a>、
+<a href="https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-16H06335/16H063352017jisseki/">2017年度</a>、
+<a href="https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-16H06335/16H063352018jisseki/">2018年度</a>、
+<a href="https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-16H06335/16H063352019jisseki/">2019年度</a>、
+<a href="https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-16H06335/16H063352020jisseki/">2020年度</a></li>
+<li><a href="https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-16H06335/16H06335seika/">研究成果報告書</a>（<a href="https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-16H06335/16H06335seika.pdf">PDF</a>）</li>
+</ul>
 #endif
 #endif
 

@@ -19,7 +19,7 @@
 <li> また, 未だ３回分のレポート及び感想を提出していないものは, 大至急提出すること.
 </ul>
 
-演習問題の解説・講評があるので, この<a href="97_Tenbou/kouhyou.ps.gz">Postscript File</a>を出力して読んで欲しい.
+<a href="97_Tenbou/kouhyou.pdf">演習問題の解説・講評（PDF、全5ページ）</a>を読んで欲しい.
 
 <hr>
 <address>

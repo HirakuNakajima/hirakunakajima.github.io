@@ -1,0 +1,34 @@
+{VERSION 2 3 "LINUX INTEL UNIX" "2.3" }
+{USTYLETAB {CSTYLE "Maple Input" -1 0 "Courier" 0 1 255 0 0 1 0 1 0 0 
+1 0 0 0 0 }{CSTYLE "" -1 256 "" 1 14 0 0 0 0 1 1 0 0 0 0 0 0 0 }
+{PSTYLE "Normal" -1 0 1 {CSTYLE "" -1 -1 "" 0 1 0 0 0 0 0 0 0 0 0 0 0 
+0 0 }0 0 0 -1 -1 -1 0 0 0 0 0 0 -1 0 }{PSTYLE "R3 Font 5" -1 256 1 
+{CSTYLE "" -1 -1 "New century schoolbook" 1 24 0 0 0 0 1 1 2 0 0 0 0 
+0 0 }0 0 0 -1 -1 -1 0 0 0 0 0 0 -1 0 }{PSTYLE "" 0 257 1 {CSTYLE "" 
+-1 -1 "" 1 18 0 0 0 0 1 1 0 0 0 0 0 0 0 }0 0 0 -1 -1 -1 0 0 0 0 0 0 
+-1 0 }}
+{SECT 0 {PARA 257 "" 0 "" {TEXT -1 32 "Examples of Minimal Surfaces (2
+)" }}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 20 "restart;with(plots):" }
+}{PARA 0 "> " 0 "" {MPLTEXT 1 0 12 "with(share):" }}{PARA 0 "> " 0 "" 
+{MPLTEXT 1 0 29 "readshare(surfaces,geometry):" }}}{EXCHG {PARA 0 "" 
+0 "" {TEXT 256 26 "Weierstrass representation" }}{PARA 0 "" 0 "" 
+{TEXT -1 78 "input = f, g : holomorphic functions in z, output = R^3 v
+alued function in u,v" }}{PARA 0 "> " 0 "" {MPLTEXT 1 0 49 "Weis := pr
+oc(f,g) assume(u,real): assume(v,real):" }}{PARA 0 "> " 0 "" {MPLTEXT 
+1 0 50 "assume(x1,real): assume(x2,real): assume(x3,real):" }}{PARA 0 
+"> " 0 "" {MPLTEXT 1 0 61 "x1 := Re(expand(subs(z = u+I*v,expand(int((
+1-g^2)*f/2,z)))));" }}{PARA 0 "> " 0 "" {MPLTEXT 1 0 63 "x2 := Re(expa
+nd(subs(z = u+I*v,expand(int(I*(1+g^2)*f/2,z)))));" }}{PARA 0 "> " 0 "
+" {MPLTEXT 1 0 53 "x3 := Re(expand(subs(z = u+I*v,expand(int(f*g,z))))
+);" }}{PARA 0 "> " 0 "" {MPLTEXT 1 0 19 "RETURN([x1,x2,x3]);" }}{PARA 
+0 "> " 0 "" {MPLTEXT 1 0 4 "end:" }}}{EXCHG {PARA 0 "" 0 "" {TEXT -1 
+27 "Example: Enneper's surface " }}{PARA 0 "> " 0 "" {MPLTEXT 1 0 86 "
+plot3d(Weis(1,z),u=-0.5..0.5, v=-0.5..0.5,scaling=CONSTRAINED,style=PA
+TCH,axes=BOXED);" }}}{EXCHG {PARA 0 "" 0 "" {TEXT -1 17 "Example: Cate
+noid" }{TEXT -1 0 "" }}{PARA 0 "> " 0 "" {MPLTEXT 1 0 93 "plot3d(Weis(
+-exp(-z),-exp(z)),u=-2..2, v=-Pi..Pi,scaling=CONSTRAINED,style=PATCH,a
+xes=BOXED);" }}}{EXCHG {PARA 0 "" 0 "" {TEXT -1 48 "1 parameter family
+ of Weierstrass representation" }{TEXT -1 0 "" }}{PARA 0 "> " 0 "" 
+{MPLTEXT 1 0 93 "animate3d(Weis(-exp(-z)*exp(I*t),-exp(z)*exp(I*t)),u=
+-2..2,v=-Pi..Pi,t=0..Pi/2,style=PATCH); " }}}}{MARK "5 1 0" 49 }
+{VIEWOPTS 1 1 0 1 1 1803 }

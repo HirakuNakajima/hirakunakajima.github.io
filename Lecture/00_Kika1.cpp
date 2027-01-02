@@ -232,8 +232,7 @@ X(f_1 + f_2) = X f_1 + X f_2, X(f_1 f_2) = Xf_1×f_2 + f_1×X f_2 (ライプニ�
 
 <hr>
 <a name="試験問題"></a><h2>9月20日試験</h2>
-試験問題<a href="00_Kika1/kika1.pdf">(pdf file)</a>,
-<a href="00_Kika1/kika1.ps">(postscript file)</a>
+<a href="00_Kika1/kika1.pdf">試験問題（PDF）</a>
 
 <hr>
 <a name="合格者発表"></a>
@@ -241,8 +240,7 @@ X(f_1 + f_2) = X f_1 + X f_2, X(f_1 f_2) = Xf_1×f_2 + f_1×X f_2 (ライプニ�
 
 <hr>
 <a name="追試問題"></a><h2>10月27日追試</h2>
-追試問題<a href="00_Kika1/tuishi1.pdf">(pdf file)</a>
-<a href="00_Kika1/tuishi1.ps">(postscript file)</a>
+<a href="00_Kika1/tuishi1.pdf">追試問題（PDF）</a>
 <br>
 授業の都合等により追試を受けられなかったもので, 事前に申し出たものに対
 しては, 再追試, 面接, 等の処置を取ります. 追試の合格発表とともに掲示し

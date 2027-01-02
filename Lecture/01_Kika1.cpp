@@ -290,8 +290,7 @@ g○f: L → N もC<sup>∞</sup>級写像である.
 <hr>
 <a name="試験問題"></a><h2>試験問題</h2>
 
-<a href="01_Kika1/kika1.ps.gz">postscript file</a>,
-<a href="01_Kika1/kika1.pdf">pdf file</a>
+<a href="01_Kika1/kika1.pdf">試験問題（PDF）</a>
 
 <hr>
 <a name="合格者"></a><h2>合格者発表</h2>
@@ -306,12 +305,9 @@ g○f: L → N もC<sup>∞</sup>級写像である.
 
 <hr>
 <a name="追試試験問題"></a><h2>追試</h2>
-試験問題<a href="01_Kika1/tuisi.pdf">(pdf file)</a>
-<a href="01_Kika1/tuisi.ps.gz">(postscript file)</a>
+<a href="01_Kika1/tuisi.pdf">追試問題（PDF）</a>
 <br>
-解答例
-<a href="01_Kika1/tuisi_ans.pdf">(pdf file)</a>
-<a href="01_Kika1/tuisi_ans.ps.gz">(postscript file)</a>
+<a href="01_Kika1/tuisi_ans.pdf">追試の解答例（PDF）</a>
 <hr> <address> <a
 href="mailto:nakajima@kusm.kyoto-u.ac.jp">nakajima@kusm.kyoto-u.ac.jp</a>
 </address>

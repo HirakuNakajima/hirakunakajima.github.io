@@ -148,7 +148,7 @@
 
 <hr>
 <a name="試験問題"></a><h2>試験問題</h2>
-<a href="03_Bibunkika/exam.pdf">pdf file</a>, <a href="03_Bibunkika/exam.ps.gz">gzipped postscript file</a>
+<a href="03_Bibunkika/exam.pdf">試験問題（PDF）</a>
 
 <hr>
 <a name="合格者発表と講評"></a><h2>合格者発表と講評</h2>

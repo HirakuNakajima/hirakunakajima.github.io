@@ -55,7 +55,7 @@ This is still tentative.
 #endif
 
 #ifdef HTML
-<a href="schedule.pdf">PDF</a> version
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/schedule.pdf">PDF</a> version
 <p>
 #endif
 
@@ -83,7 +83,7 @@ This is still tentative.
 \\
 13:30 -- 14:30 & Aaron Lauda & (Columbia) & 
 #ifdef HTML
-<a href="20070510 A.Lauda Jones polynomial and its extension to tangles.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070510%20A.Lauda%20Jones%20polynomial%20and%20its%20extension%20to%20tangles.pdf">
 Jones polynomial and its extension to tangles 
 </a>
 #else
@@ -103,7 +103,7 @@ Overview of Khovanov Homology
 \\
 10:00 -- 12:00 & Aaron Lauda & & 
 #ifdef HTML
-<a href="20070511 A.Lauda A homological invariant of tangles and tangle cobordisms.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070511%20A.Lauda%20A%20homological%20invariant%20of%20tangles%20and%20tangle%20cobordisms.pdf">
 #endif
 A homological invariant of tangles and tangle cobordisms
 #ifdef HTML
@@ -114,7 +114,7 @@ A homological invariant of tangles and tangle cobordisms
 14:00 -- 15:00 & Dror Bar-Natan & & Overview of Khovanov Homology, II \\
 15:30 -- 16:30 & Aaron Lauda & & 
 #ifdef HTML
-<a href="20070511 A.Lauda sl(3) link homology.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070511%20A.Lauda%20sl%283%29%20link%20homology.pdf">
 #endif
 $sl(3)$ link homology
 #ifdef HTML
@@ -150,7 +150,7 @@ An introduction to Khovanov homology
 \\
 11:00 -- 12:00 & Lev Rozansky & (North Carolina) & 
 #ifdef HTML
-<a href="20070514 L.Rozansky An introduction to matrix factorizations.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070514%20L.Rozansky%20An%20introduction%20to%20matrix%20factorizations.pdf">
 #endif
 An introduction to matrix factorizations 
 #ifdef HTML
@@ -159,7 +159,7 @@ An introduction to matrix factorizations
 \\
 13:30 -- 14:30 & Ciprian Manolescu & (Columbia) & 
 #ifdef HTML
-<a href="20070514 C.Manolescu Knot Floer homology I.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070514%20C.Manolescu%20Knot%20Floer%20homology%20I.pdf">
 #endif
 Knot Floer homology I 
 #ifdef HTML
@@ -168,7 +168,7 @@ Knot Floer homology I
 \\
 15:00 -- 16:00 & Sergei Gukov & (Caltech) & 
 #ifdef HTML
-<a href="20070514 S.Gukov Link homologies and open Gromov-Witten invariants.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070514%20S.Gukov%20Link%20homologies%20and%20open%20Gromov-Witten%20invariants.pdf">
 #endif
 Link Homologies and Open Gromov-Witten Invariants
 #ifdef HTML
@@ -189,7 +189,7 @@ the easy way
 \\
 11:00 -- 12:00 & Lev Rozansky & & 
 #ifdef HTML
-<a href="20070515 L.Rozansky Categorification of SU(N) HOMFLY-PT polynomial.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070515%20L.Rozansky%20Categorification%20of%20SU%28N%29%20HOMFLY-PT%20polynomial.pdf">
 #endif
 Categorification of the $SU(N)$ HOMFLY-PT polynomial
 #ifdef HTML
@@ -198,7 +198,7 @@ Categorification of the $SU(N)$ HOMFLY-PT polynomial
 \\
 13:30 -- 14:30 & Ciprian Manolescu & & 
 #ifdef HTML
-<a href="20070515 C.Manolescu Knot Floer homology II.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070515%20C.Manolescu%20Knot%20Floer%20homology%20II.pdf">
 #endif
 Knot Floer homology II 
 #ifdef HTML
@@ -207,7 +207,7 @@ Knot Floer homology II
 \\
 15:00 -- 16:00 & Sergei Gukov & & 
 #ifdef HTML
-<a href="20070515 S.Gukov Gauge theory and categorification.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070515%20S.Gukov%20Gauge%20theory%20and%20categorification.pdf">
 #endif
 Gauge Theory and Categorification 
 #ifdef HTML
@@ -216,7 +216,7 @@ Gauge Theory and Categorification
 \\
 16:30 -- 17:30 & Marko Stosic & (Inst. Super. T\'ec.) & 
 #ifdef HTML
-<a href="20070515 M.Stosic Homology of torus knots and links.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070515%20M.Stosic%20Homology%20of%20torus%20knots%20and%20links.pdf">
 #endif
 Homology of torus knots and links
 #ifdef HTML
@@ -227,7 +227,7 @@ Homology of torus knots and links
 \\
 9:30 -- 10:30 & Joel Kamnitzer & (Berkeley) & 
 #ifdef HTML
-<a href="20070516 J.Kamnitzer Knot homology via derived categories of coherent sheaves.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070516%20J.Kamnitzer%20Knot%20homology%20via%20derived%20categories%20of%20coherent%20sheaves.pdf">
 #endif
 Knot homology via derived categories of coherent sheaves:{{\small motivation and geometric setup}}
 #ifdef HTML
@@ -236,7 +236,7 @@ Knot homology via derived categories of coherent sheaves:{{\small motivation and
 \\
 11:00 -- 12:00 & Raphael Rouquier & (Oxford) & 
 #ifdef HTML
-<a href="20070516 R.Rouquier sl(2)-categorification.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070516%20R.Rouquier%20sl%282%29-categorification.pdf">
 #endif
 $sl(2)$-categorification 
 #ifdef HTML
@@ -245,7 +245,7 @@ $sl(2)$-categorification
 \\
 13:30 -- 14:30 & Catharina Stroppel & (Glasgow) &
 #ifdef HTML
-<a href="20070516 C.Stroppel An introduction into representation theory of Lie algebras.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070516%20C.Stroppel%20An%20introduction%20into%20representation%20theory%20of%20Lie%20algebras.pdf">
 #endif
 An introduction into representation theory of Lie algebras 
 #ifdef HTML
@@ -255,7 +255,7 @@ An introduction into representation theory of Lie algebras
 15:00 -- 16:00 & Marco MacKaay & (Algarve) & Towards an $sl(n)$ link homology theory using foams {{\small (joint work with Marko Stosic and Pedro Vaz)}} \\
 16:30 -- 17:30 & Alexander Shumakovitch & (Washington) & 
 #ifdef HTML
-<a href="20070516 A.Shumakovitch Naive Categorification of the sl(N) Skein Polynomial.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070516%20A.Shumakovitch%20Naive%20Categorification%20of%20the%20sl%28N%29%20Skein%20Polynomial.pdf">
 #endif
 Naive Categorification of the Skein $sl(N)$ Polynomial 
 #ifdef HTML
@@ -270,7 +270,7 @@ Naive Categorification of the Skein $sl(N)$ Polynomial
 \\
 9:30 -- 10:30 & Sabin Cautis & (Harvard) & 
 #ifdef HTML
-<a href="20070517 S.Cautis Knot homology via derived categories of coherent sheaves.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070517%20S.Cautis%20Knot%20homology%20via%20derived%20categories%20of%20coherent%20sheaves.pdf">
 #endif
 Knot homology via derived categories of coherent sheaves:
 {{\small spherical twists and relation to Khovanov homology}}
@@ -280,7 +280,7 @@ Knot homology via derived categories of coherent sheaves:
 \\
 11:00 -- 12:00 & Raphael Rouquier & & 
 #ifdef HTML
-<a href="20070517 R.Rouquier Higher representation theory.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070517%20R.Rouquier%20Higher%20representation%20theory.pdf">
 #endif
 Higher representation theory 
 #ifdef HTML
@@ -289,7 +289,7 @@ Higher representation theory
 \\
 13:30 -- 14:30 & Catharina Stroppel & &
 #ifdef HTML
-<a href="20070517 C.Stroppel Khovanov's algebra H_n appearing naturally in representation theory.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070517%20C.Stroppel%20Khovanov%27s%20algebra%20H_n%20appearing%20naturally%20in%20representation%20theory.pdf">
 #endif
 Khovanov's algebra $H_n$ appearing naturally in representation theory 
 #ifdef HTML
@@ -298,7 +298,7 @@ Khovanov's algebra $H_n$ appearing naturally in representation theory
 \\
 15:00 -- 16:00 & Joshua Sussan & (Yale) &  
 #ifdef HTML
-<a href="20070517 J.Sussan Category O and the colored Jones polynomial.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070517%20J.Sussan%20Category%20O%20and%20the%20colored%20Jones%20polynomial.pdf">
 #endif
 Category ${\mathcal O}$ and the colored Jones polynomial
 #ifdef HTML
@@ -318,7 +318,7 @@ The Virtues of Being an Isomorphism
  \\
 11:00 -- 12:00 & Lev Rozansky & & 
 #ifdef HTML
-<a href="20070518 L.Rozansky Categorification of the SO(2N) Kauffman polynomial.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070518%20L.Rozansky%20Categorification%20of%20the%20SO%282N%29%20Kauffman%20polynomial.pdf">
 #endif
 Categorification of the $SO(2N)$ Kauffman polynomial
 #ifdef HTML
@@ -327,7 +327,7 @@ Categorification of the $SO(2N)$ Kauffman polynomial
 \\
 13:30 -- 14:30 & Peter Ozsvath & (Columbia) & 
 #ifdef HTML
-<a href="20070518 P.Ozsvath Knot Floer homology III.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070518%20P.Ozsvath%20Knot%20Floer%20homology%20III.pdf">
 #endif
 Knot Floer homology III 
 #ifdef HTML
@@ -336,7 +336,7 @@ Knot Floer homology III
 \\
 14:45 -- 15:45 & Ciprian Manolescu & & 
 #ifdef HTML
-<a href="20070518 C.Manolescu Knot Floer homology IV.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070518%20C.Manolescu%20Knot%20Floer%20homology%20IV.pdf">
 #endif
 Knot Floer homology IV 
 #ifdef HTML
@@ -358,7 +358,7 @@ Knot Floer homology IV
 \\
 10:30 -- 11:30 & Susumu Ariki & (RIMS) & 
 #ifdef HTML
-<a href="20070521 S.Ariki Integrable U(sl_e)-modules via cyclotomic Hecke algebras.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070521%20S.Ariki%20Integrable%20U%28sl_e%29-modules%20via%20cyclotomic%20Hecke%20algebras.pdf">
 #endif
 Integrable ${\dot U}(\hat{{{sl}}}_e)$-modules via cyclotomic Hecke algebras 
 #ifdef HTML
@@ -367,7 +367,7 @@ Integrable ${\dot U}(\hat{{{sl}}}_e)$-modules via cyclotomic Hecke algebras
 \\
 13:30 -- 14:30 & Peter Ozsvath &  & 
 #ifdef HTML
-<a href="20070521 P.Ozsvath Knot Floer homology V.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070521%20P.Ozsvath%20Knot%20Floer%20homology%20V.pdf">
 #endif
 Knot Floer homology V 
 #ifdef HTML
@@ -376,7 +376,7 @@ Knot Floer homology V
 \\
 15:00 -- 16:00 & Kokoro Tanaka & (Gakushuin) & 
 #ifdef HTML
-<a href="20070521 K.Tanaka  Khovanov-Jacobsson numbers of surface-knots and their extension.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070521%20K.Tanaka%20%20Khovanov-Jacobsson%20numbers%20of%20surface-knots%20and%20their%20extension.pdf">
 #endif
  Khovanov-Jacobsson numbers of surface-knots and their extension 
 #ifdef HTML
@@ -387,7 +387,7 @@ Knot Floer homology V
 \\
 9:30 -- 10:30 & Catharina Stroppel & & 
 #ifdef HTML
-<a href="20070522 C.Stroppel Invariants of tangles and Cobordisms From Jones to Kauffman and BMW.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070522%20C.Stroppel%20Invariants%20of%20tangles%20and%20Cobordisms%20From%20Jones%20to%20Kauffman%20and%20BMW.pdf">
 #endif
 Invariants of tangles and Cobordisms: From Jones to Kauffman and BMW
 #ifdef HTML
@@ -399,7 +399,7 @@ Invariants of tangles and Cobordisms: From Jones to Kauffman and BMW
 \\
 15:00 -- 16:00 & Peter Ozsvath &  & 
 #ifdef HTML
-<a href="20070522 P.Ozsvath Knot Floer homology VI.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070522%20P.Ozsvath%20Knot%20Floer%20homology%20VI.pdf">
 #endif
 Knot Floer homology VI 
 #ifdef HTML
@@ -412,7 +412,7 @@ Knot Floer homology VI
 \\
 9:30 -- 10:30 & Joel Kamnitzer & & 
 #ifdef HTML
-<a href="20070523 J.Kamnitzer The affine Grassmannian and the geometric Satake correspondence I.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070523%20J.Kamnitzer%20The%20affine%20Grassmannian%20and%20the%20geometric%20Satake%20correspondence%20I.pdf">
 #endif
 The affine Grassmannian and the geometric Satake correspondence I 
 #ifdef HTML
@@ -421,7 +421,7 @@ The affine Grassmannian and the geometric Satake correspondence I
 \\
 11:00 -- 12:00 & Scott Morrison & &
 #ifdef HTML
-<a href="20070523 S.Morrison Functoriality and duality in Khovanov homology.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070523%20S.Morrison%20Functoriality%20and%20duality%20in%20Khovanov%20homology.pdf">
 #endif
 Functoriality and duality in Khovanov homology 
 #ifdef HTML
@@ -436,7 +436,7 @@ Functoriality and duality in Khovanov homology
 \\
 9:30 -- 10:30 & Joel Kamnitzer & & 
 #ifdef HTML
-<a href="20070524 J.Kamnitzer The affine Grassmannian and the geometric Satake correspondence II.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070524%20J.Kamnitzer%20The%20affine%20Grassmannian%20and%20the%20geometric%20Satake%20correspondence%20II.pdf">
 #endif
 The affine Grassmannian and the geometric Satake correspondence II
 #ifdef HTML
@@ -445,7 +445,7 @@ The affine Grassmannian and the geometric Satake correspondence II
 \\
 11:00 -- 12:00 & Stephan Wehrli & (Columbia) & 
 #ifdef HTML
-<a href="20070524 S.Wehrli Mutation invariance of Khovanov homology.pdf">
+<a href="https://www.kurims.kyoto-u.ac.jp/~nakajima/07_Link%20homology%20and%20categorification/20070524%20S.Wehrli%20Mutation%20invariance%20of%20Khovanov%20homology.pdf">
 #endif
 Mutation invariance of Khovanov homology over ${\mathbf Z}/2{\mathbf Z}$
 #ifdef HTML

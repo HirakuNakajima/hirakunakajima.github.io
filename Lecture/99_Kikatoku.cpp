@@ -42,7 +42,7 @@
 関連論文
 </h2>
 <ul>
-<li><a href="quiver.dvi.gz">Quiver varieties and finite dimensional representations of quantum affine algebras</a>(dvi file)
+<li><a href="https://arxiv.org/abs/math/9912158">Quiver varieties and finite dimensional representations of quantum affine algebras</a>（プレプリント版、arXiv:math/9912158）
 <li>
 数理研講究録原稿 (日本語解説)<a href="../TeX/jquiver.pdf">PDF</a>
 <li>

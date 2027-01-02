@@ -221,9 +221,13 @@ the AMS site</a>.
 <a href="http://xxx.yukawa.kyoto-u.ac.jp/abs/math/0009231">
 $t$-analogue of the $q$-characters of finite dimensional
 representations of quantum affine algebras, math.QA/0009231</a> and
-<a href="TeX/refl.ps.gz">
-Reflection functors for quiver varieties and Weyl group actions
-</a>
+<a href="TeX/refl_longer.pdf">
+Reflection functors for quiver varieties and Weyl group actions</a>
+#ifdef JAPAN
+（長い版のプレプリント、PDF）
+#else
+(longer preprint, PDF)
+#endif
 (2000/10/03)
 
 <li>
@@ -387,14 +391,18 @@ Japan-Americ Frotiers of Science というのに行ってきましたので, そ
 #ifdef JAPAN
 <li>雑誌数学原稿「曲面上の点のHilbert概型とHeisenberg代数」を
 <blink><font color="#ff0000">update</font></blink>した.
-<a href="TeX/suugaku.ps">gzipped ps file(300dpi)</a>,
-<a href="TeX/suugaku.tex.gz">gzipped TeX source (pLaTeX2e+amstex+eepic)</a>
+<a href="https://www.jstage.jst.go.jp/article/sugaku1947/50/4/50_4_385/_article/-char/ja/">『数学』掲載版（J-STAGE）</a>・<a href="https://www.jstage.jst.go.jp/article/sugaku1947/50/4/50_4_385/_pdf/-char/ja">掲載版PDF</a>
 (1998/04/16)
 #endif
 
 <li>I have deleted some links. (1998/04/15)
 
-<li>McKay correspondence and Hilbert schemes in dimension three (with Yukari Ito)<a href="TeX/3dmckay.ps"> gzipped ps file (300dpi)</a>
+<li>McKay correspondence and Hilbert schemes in dimension three (with Yukari Ito)
+#ifdef JAPAN
+<a href="https://arxiv.org/abs/math/9803120">プレプリント版（arXiv:math/9803120）</a>
+#else
+<a href="https://arxiv.org/abs/math/9803120">Preprint (arXiv:math/9803120)</a>
+#endif
 (1998/03/03)
 
 #ifdef JAPAN
@@ -408,13 +416,11 @@ Japan-Americ Frotiers of Science というのに行ってきましたので, そ
 
 <li>雑誌数学原稿「曲面上の点のHilbert概型とHeisenberg代数」を
 <blink><font color="#ff0000">update</font></blink>した.
-<a href="TeX/suugaku.ps.0217">gzipped ps file(300dpi)</a>,
-<a href="TeX/suugaku.tex.0217">gzipped TeX source (pLaTeX2e+amstex+eepic)</a>
+<a href="https://www.jstage.jst.go.jp/article/sugaku1947/50/4/50_4_385/_article/-char/ja/">『数学』掲載版（J-STAGE）</a>・<a href="https://www.jstage.jst.go.jp/article/sugaku1947/50/4/50_4_385/_pdf/-char/ja">掲載版PDF</a>
 (1998/02/17)
 
 <li>雑誌数学原稿「曲面上の点のHilbert概型とHeisenberg代数」
-<a href="TeX/suugaku.ps.gz">gzipped ps file(300dpi)</a>,
-<a href="TeX/suugaku.tex.gz">gzipped TeX source (pLaTeX2e+amstex+eepic)</a>
+<a href="https://www.jstage.jst.go.jp/article/sugaku1947/50/4/50_4_385/_article/-char/ja/">『数学』掲載版（J-STAGE）</a>・<a href="https://www.jstage.jst.go.jp/article/sugaku1947/50/4/50_4_385/_pdf/-char/ja">掲載版PDF</a>
 (1998/02/09)
 #endif
 

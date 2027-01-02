@@ -729,9 +729,9 @@ Birthday of Christian Blanchet)</a>, <a href="http://www.iesc.univ-corse.fr/inde
 <li>3月21日～24日, 日本数学会, 明治大学 (行きません。)
 #endif
 #ifdef JAPAN
-<li>Feb. 16 - 20, 合宿型セミナー, <a href="http://www.kurims.kyoto-u.ac.jp/~nakajima/project2014.html">Geometric Representation Theory</a>, <a href="http://www.viewhotels.co.jp/irako/">伊良子ビューホテル</a> (Organizer)
+<li>Feb. 16 - 20, 合宿型セミナー, <a href="project2014.html">Geometric Representation Theory</a>, <a href="http://www.viewhotels.co.jp/irako/">伊良子ビューホテル</a> (Organizer)
 #endif
-<li>Jan. 19 - 23, Winter School on Representation Theory, <a href="http://www.kurims.kyoto-u.ac.jp/~nakajima/project2014.html">Geometric Representation Theory</a>, Kyoto (Organizer)
+<li>Jan. 19 - 23, Winter School on Representation Theory, <a href="project2014.html">Geometric Representation Theory</a>, Kyoto (Organizer)
 </ul>
 
 
@@ -778,7 +778,7 @@ Birthday of Christian Blanchet)</a>, <a href="http://www.iesc.univ-corse.fr/inde
 <li>Sep. 15 - 19, <a href="http://www2.warwick.ac.uk/fac/sci/maths/research/events/2014-15/symposium/mcoq/">McKay correspondence, Orbifolds, Quivers</a>, Warwick
 <li>Sep. 8 - 12, <a href="http://www2.warwick.ac.uk/fac/sci/maths/research/events/2014-15/symposium/idc/">Introduction to Derived Categories</a>, Warwick
 <li>Aug.6 - 9, <a href="https://sites.google.com/site/icm2014satelliterepn/home">ICM satellite conference, Representation Theory and Related Topics</a>, Daegu, Korea
-<li>July 21 - Aug. 1, <a href="http://www.kurims.kyoto-u.ac.jp/~nakajima/project2014.html">Geometric Representation Theory</a>, Kyoto (Organizer)
+<li>July 21 - Aug. 1, <a href="project2014.html">Geometric Representation Theory</a>, Kyoto (Organizer)
 <li>June 16 - 20, <a href="http://www.lorentzcenter.nl/lc/web/2014/635/info.php3?wsid=635&venue=Oort">Workshop on Instanton Counting: Moduli Spaces, Representation Theory and Integrable Systems</a>, Lorentz Center, Leiden
 #ifdef JAPAN
 <li>3月15日～18日, 日本数学会, 学習院大学

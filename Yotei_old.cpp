@@ -363,8 +363,11 @@ on Arithmetic, Geometry, and Physics</a>, Aug. 9 - 13, 5 x 90 minutes Lectures a
    <li><a name="titech2020">Jun. 22 - 26, Intensive Lectures at Tokyo Insitute of Technology via Zoom, June 22 - 26, 2020</a>
    <ul>
    <li>Theme : Mathematical Definition of Coulomb branches of 3d supersymmetric gauge theories
-   <li><a href="Lecture/20_titech/R2前期集中講義(中島先生)_20200605.pdf" target="_blanck">
-   Lecture Time Table</a>
+#ifdef JAPAN
+   <li><a href="https://syllabus.s.isct.ac.jp/courses/2020/1/1-11-411111-0-0/202003883">数学特別講義C（MTH.E433）のシラバス</a>
+#else
+   <li><a href="https://syllabus.s.isct.ac.jp/courses/2020/1/1-11-411111-0-0/202003883?hl=en">Course syllabus (MTH.E433)</a>
+#endif
    <li>Lectures will be given in English, and delivered by zoom.
    <li>The zoom access is restricted to students and members of Tokyo Insitute of Technology.
    </ul>
@@ -954,9 +957,12 @@ CIRM, Luminy
 #endif
 <li>Sep. 19 - 23, Shanghai Jiao Tong University
 <li>Sep. 4 - 9, <a href="http://www.birs.ca/events/2011/5-day-workshops/11w5137">Cluster algebras, representation theory, and Poisson geometry</a>, Banff
-   <ul><li>
-   <a href="Talks/2011-09-06 Banff.pdf">pdf</a>
-   <li><a href="Talks/2011-09-06 Banff_old.pdf">original version (font problem)</a>
+   <ul>
+#ifdef JAPAN
+   <li><a href="Talks/2011-09-06%20Banff.pdf">講演資料（PDF、フォント修正版）</a>
+#else
+   <li><a href="Talks/2011-09-06%20Banff.pdf">Slides (PDF, corrected fonts)</a>
+#endif
    </ul>
 #ifdef JAPAN
 <li>8/25, 26, <a href="http://www.math.is.tohoku.ac.jp/~fujiwara/sendai2011">仙台シンポジウム2011</a>
@@ -1605,8 +1611,8 @@ Talk Title : Computation of Betti numbers of quiver varieties
 #endif
 
 #ifdef JAPAN
-<li>7月7日, 大阪大学理学部, <a href="osaka.ppt">「理学への招待」</a>
-講演題目: <a href="TeX/osaka2006.pdf">数学と物理学の絡み合い</a>
+<li>7月7日, 大阪大学理学部「理学への招待」<br>
+講演題目　<a href="TeX/osaka2006.pdf">数学と物理学の絡み合い（PDF）</a>
 #endif
 
 #ifdef JAPAN

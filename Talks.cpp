@@ -38,8 +38,8 @@ SORRY, if I give Talks in JAPANESE, I also write Resumes in Japanese.
 
 <ul>
 #ifdef JAPAN
-<li>2003/05/16<a href="Talks/200304.html">東大数理談話会</a>
-<a href="2003Todai/index.html">講演のRealVideoファイル</a>
+<li>2003/05/16　東大数理談話会「インスタントンの数え上げ - Nekrasovの予想, 戸田階層, blowup公式」<br>
+<a href="Talks/200304.html">講演要旨</a>　<a href="https://www.ms.u-tokyo.ac.jp/web/video/danwakai/idx_danwa2003.html">東大の収録一覧</a>（映像は未公開）
 #endif
 </ul>
 

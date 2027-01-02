@@ -1906,8 +1906,8 @@ Baltimore, Maryland, AMS
 Harvard-MIT-Brandeis-Northeastern Colloquia</a>, USA,
 Quiver varieties and quantum toroidal algebras
 #ifdef JAPAN
-<li> 5月16日, 東大数理談話会, <a href="Talks/200304.html">インスタントンの数え上げ - Nekrasovの予想, 戸田階層, blowup公式</a>
-<a href="200305Todai/index.html">講演のRealVideoファイル</a>
+<li> 5月16日, 東大数理談話会, インスタントンの数え上げ - Nekrasovの予想, 戸田階層, blowup公式<br>
+<a href="Talks/200304.html">講演要旨</a>　<a href="https://www.ms.u-tokyo.ac.jp/web/video/danwakai/idx_danwa2003.html">東大の収録一覧</a>（映像は未公開）
 <li> 5月21日, 京大大談話会, <a href="Talks/200304.html">インスタントンの数え上げ - Nekrasovの予想, 戸田階層, blowup公式</a>
 <li> 5月27日, 京大微分トポロジーセミナー, <a href="Talks/200304.html">インスタントンの数え上げ - Nekrasovの予想の証明</a>
 #endif

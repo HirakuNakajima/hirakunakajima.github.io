@@ -129,8 +129,9 @@ In this academic year (2004 Apr. - 2005 Mar.) I am a chairperson of the Departme
 <li><a href="Enumerative/Enumerative.html">Enumerative geometry on moduli spacesの案内</a>
 (2003/11/26)
 
-<li>5月16日の東大数理談話会``インスタントンの数え上げ - Nekrasovの予想, 戸田階層, blowup公式''の<a href="200305Todai/index.html">RealVideoファイル</a>をおきました.
-(2003/06/19)
+<li>5月16日の東大数理談話会「インスタントンの数え上げ - Nekrasovの予想, 戸田階層, blowup公式」の映像をRealVideo形式で掲載しました。
+(2003/06/19)<br>
+現在の案内　<a href="Talks/200304.html">講演要旨</a>　<a href="https://www.ms.u-tokyo.ac.jp/web/video/danwakai/idx_danwa2003.html">東大の収録一覧</a>（映像は未公開）
 #endif
 
 <li>

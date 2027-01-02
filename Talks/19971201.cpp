@@ -17,8 +17,10 @@
 概要: 曲面の上の点のヒルベルト概型の基本的な性質, そのホモロジー群の計
 算とハイゼンベルグ代数の表現の構成, 単純特異点の特異点解消とMcKay対応
 などについて, 出来るだけ予備知識を仮定せずに紹介します. 最後の部分以外
-は, ほぼ 東大での<a href="../TeX/lecture.dvi.gz">講義録</a>
-に沿って進めます.
+は, ほぼ東大での講義録に沿って進めます.
+
+<p>この講義録をもとにした刊行版　<i>Lectures on Hilbert schemes of points on surfaces</i>
+（AMS, 1999）［<a href="https://ci.nii.ac.jp/ncid/BA43678204">CiNiiの書誌情報</a>］</p>
 
 <ul>
 <li> 12月1日(談話会) 3:30pm - 4:30pm

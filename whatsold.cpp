@@ -590,9 +590,14 @@ I moved to Department of Mathematics, Kyoto University
 <li><a href="TeX/jack.pdf"> Jack polynomials and Hilbert schemes of points (PDF) </a>
  (1996/10/31)
 
-<li><a href="TeX/lecture.dvi.gz">
-    Lectures on Hilbert schemes of points on surfaces (gzipped DVI file 198675byes)</a>
- (1996/10/10)
+<li><i>Lectures on Hilbert schemes of points on surfaces</i>
+#ifdef JAPAN
+（東大での講義録、1996/10/10 掲載）<br>
+<a href="https://ci.nii.ac.jp/ncid/BA43678204">刊行版（AMS, 1999）の書誌情報（CiNii）</a>
+#else
+(lecture notes posted on October 10, 1996)<br>
+<a href="https://ci.nii.ac.jp/ncid/BA43678204">CiNii record for the published edition (AMS, 1999)</a>
+#endif
 #ifdef JAPAN
 <li><a href="TeX/suuri5.pdf"> 
    数理科学V(εδ論法関係)の演習問題 (PDF)</a>
